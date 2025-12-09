@@ -1,0 +1,69 @@
+═══════════════════════════════════════════════════════════════
+        HOW TO RUN YOUR REACT APP - SIMPLE INSTRUCTIONS
+═══════════════════════════════════════════════════════════════
+
+STEP 1: INSTALL NODE.JS (Required - Only Once)
+═══════════════════════════════════════════════════════════════
+1. Open your web browser
+2. Go to: https://nodejs.org/
+3. Click the BIG GREEN BUTTON that says "LTS" or "Recommended"
+4. Download will start automatically
+5. Run the downloaded file
+6. Click "Next" through the installation
+7. Make sure "Add to PATH" is checked ✅
+8. Click "Install"
+9. RESTART YOUR COMPUTER after installation
+
+
+STEP 2: RUN THE APP (Every Time You Want to Use It)
+═══════════════════════════════════════════════════════════════
+
+EASY WAY:
+---------
+1. Go to folder: c:\task\
+2. Double-click: CHECK_AND_RUN.bat
+3. Wait for the app to start
+4. Open browser and go to: http://localhost:5173
+
+OR DOUBLE-CLICK THESE FILES IN ORDER:
+1. INSTALL_AND_RUN.bat (first time only)
+2. RUN_APP.bat (every time)
+
+
+MANUAL WAY (Using Command Prompt):
+----------------------------------
+1. Press Windows key + R
+2. Type: cmd
+3. Press Enter
+4. Type these commands:
+   
+   cd c:\task
+   npm install
+   npm run dev
+
+5. Open browser: http://localhost:5173
+
+
+═══════════════════════════════════════════════════════════════
+                      TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+❌ "node is not recognized"
+   → Node.js is not installed
+   → Install from https://nodejs.org/
+   → Restart computer after installation
+
+❌ "npm is not recognized"
+   → npm comes with Node.js
+   → Reinstall Node.js and check "Add to PATH"
+
+❌ Installation takes too long
+   → This is NORMAL! (2-5 minutes first time)
+   → Just wait, it's downloading packages
+
+✅ Everything working?
+   → You'll see: "Local: http://localhost:5173"
+   → Open that URL in your browser
+
+═══════════════════════════════════════════════════════════════
+
